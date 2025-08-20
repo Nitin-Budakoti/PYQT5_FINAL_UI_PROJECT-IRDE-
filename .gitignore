@@ -1,0 +1,40 @@
+# Recordings and videos
+recordings/
+*.avi
+
+# Logs
+logs/
+*.log
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Runtime files
+runtime/
+
+# Model weights (if they're large)
+*.pt
+*.pth
+*.weights
